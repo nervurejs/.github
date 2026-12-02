@@ -18,8 +18,8 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/nervure"><img src="https://img.shields.io/npm/v/nervure.svg?label=nervure&color=2a9d8f" alt="nervure on npm"></a>
   <a href="https://www.npmjs.com/package/nervure"><img src="https://img.shields.io/npm/dm/nervure.svg?color=2a9d8f" alt="Downloads"></a>
-  <a href="https://packagist.org/packages/benmacha/ux-nervure"><img src="https://img.shields.io/packagist/v/benmacha/ux-nervure.svg?label=symfony&color=2a9d8f" alt="Symfony UX package"></a>
-  <a href="https://packagist.org/packages/benmacha/laravel-nervure"><img src="https://img.shields.io/packagist/v/benmacha/laravel-nervure.svg?label=laravel&color=2a9d8f" alt="Laravel package"></a>
+  <a href="https://packagist.org/packages/nervure/symfony"><img src="https://img.shields.io/packagist/v/nervure/symfony.svg?label=symfony&color=2a9d8f" alt="Symfony UX package"></a>
+  <a href="https://packagist.org/packages/nervure/laravel"><img src="https://img.shields.io/packagist/v/nervure/laravel.svg?label=laravel&color=2a9d8f" alt="Laravel package"></a>
   <img src="https://img.shields.io/badge/license-MIT-2a9d8f.svg" alt="MIT">
 </p>
 
@@ -27,10 +27,10 @@
 
 | | What it is | Install |
 |---|---|---|
-| **[nervure](https://github.com/nervurejs/nervure)** | Charts, maps and diagrams: lines, bars, finance, statistics, flows, Gantt, 3D, weather, energy, real estate, maps of 239 countries, dashboards, live data, exports, Mermaid import | `npm install nervure` |
-| **[@nervure/icons](https://github.com/nervurejs/nervure/tree/main/packages/icons)** | Animated SVG icons drawn by hand, one colour or two, that draw themselves in and move on load, hover, click or in a loop | `npm install @nervure/icons` |
-| **[ux-nervure](https://github.com/nervurejs/ux-nervure)** | Symfony UX bundle: a Twig component and a Stimulus controller | `composer require benmacha/ux-nervure` |
-| **[laravel-nervure](https://github.com/nervurejs/laravel-nervure)** | Laravel package: a Blade component, Livewire ready | `composer require benmacha/laravel-nervure` |
+| **[nervure](https://github.com/nervurejs/nervure)** | 295 charts, maps and diagrams: lines, bars, finance, statistics, flows, Gantt, thirty 3D charts, weather, energy, transport, real estate, money, maps of 239 countries, dashboards, live data, exports, Mermaid import | `npm install nervure` |
+| **[@nervure/icons](https://github.com/nervurejs/nervure/tree/main/packages/icons)** | 134 animated SVG icons drawn by hand, one colour or two, that draw themselves in and move on load, hover, click or in a loop | `npm install @nervure/icons` |
+| **[symfony](https://github.com/nervurejs/symfony)** | Symfony UX bundle: a Twig component and a Stimulus controller | `composer require nervure/symfony` |
+| **[laravel](https://github.com/nervurejs/laravel)** | Laravel package: a Blade component, Livewire ready | `composer require nervure/laravel` |
 | **[nervurejs.github.io](https://github.com/nervurejs/nervurejs.github.io)** | The website, built from the docs of nervure | |
 
 Coming next in the family: selects (single and multiple) and a date and time picker, sharing the same themes.
